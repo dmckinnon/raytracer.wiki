@@ -1,0 +1,3 @@
+## Global Illumination using Photon Maps, [Jensen 1996](http://graphics.ucsd.edu/~henrik/papers/photon_map/global_illumination_using_photon_maps_egwr96.pdf)
+
+Bidirectional path tracing is an extension of base ray tracing, where a ray is not only traced from the camera into the scene but also simultaneously a ray is traced from the light source into the scene, and after a set number of bounces each, the two are forced to meet (as I understand it). But this still hits many problems
